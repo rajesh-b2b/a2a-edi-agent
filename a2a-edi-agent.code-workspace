@@ -1,0 +1,25 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../gitrepo"
+		},
+		{
+			"path": "../gitrepo/catalog-agent"
+		},
+		{
+			"path": "../medical"
+		},
+		{
+			"path": "../testfiles"
+		},
+		{
+			"path": "../ai"
+		},
+		{
+			"path": "../ai/edi-analysis-agent"
+		}
+	]
+}
